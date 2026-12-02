@@ -1,0 +1,7 @@
+﻿# Entornos virtuales y caché de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+# Pesos intermedios de entrenamiento
+last.pt

@@ -1,0 +1,36 @@
+{
+  "imagen": "IMG_3902",
+  "total_detecciones": 5,
+  "detecciones": [
+    {
+      "class_id": 5,
+      "class_name": "LED",
+      "confidence": 0.8287,
+      "polygon_area": 12231.5
+    },
+    {
+      "class_id": 5,
+      "class_name": "LED",
+      "confidence": 0.7644,
+      "polygon_area": 11246.0
+    },
+    {
+      "class_id": 5,
+      "class_name": "LED",
+      "confidence": 0.5575,
+      "polygon_area": 7255.5
+    },
+    {
+      "class_id": 5,
+      "class_name": "LED",
+      "confidence": 0.5215,
+      "polygon_area": 9561.0
+    },
+    {
+      "class_id": 5,
+      "class_name": "LED",
+      "confidence": 0.5155,
+      "polygon_area": 8554.0
+    }
+  ]
+}

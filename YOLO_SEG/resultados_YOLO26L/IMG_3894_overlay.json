@@ -1,0 +1,12 @@
+{
+  "imagen": "IMG_3894",
+  "total_detecciones": 1,
+  "detecciones": [
+    {
+      "class_id": 5,
+      "class_name": "LED",
+      "confidence": 0.5785,
+      "polygon_area": 8703.0
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "imagen": "IMG_3903",
+  "total_detecciones": 2,
+  "detecciones": [
+    {
+      "class_id": 6,
+      "class_name": "Resistor",
+      "confidence": 0.9054,
+      "polygon_area": 8471.0
+    },
+    {
+      "class_id": 6,
+      "class_name": "Resistor",
+      "confidence": 0.8978,
+      "polygon_area": 9632.0
+    }
+  ]
+}

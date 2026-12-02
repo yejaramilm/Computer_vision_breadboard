@@ -1,0 +1,36 @@
+{
+  "imagen": "IMG_3911",
+  "total_detecciones": 5,
+  "detecciones": [
+    {
+      "class_id": 1,
+      "class_name": "Capacitor",
+      "confidence": 0.9712,
+      "polygon_area": 10412.5
+    },
+    {
+      "class_id": 6,
+      "class_name": "Resistor",
+      "confidence": 0.8546,
+      "polygon_area": 8325.5
+    },
+    {
+      "class_id": 6,
+      "class_name": "Resistor",
+      "confidence": 0.8539,
+      "polygon_area": 9096.5
+    },
+    {
+      "class_id": 1,
+      "class_name": "Capacitor",
+      "confidence": 0.7743,
+      "polygon_area": 10721.0
+    },
+    {
+      "class_id": 6,
+      "class_name": "Resistor",
+      "confidence": 0.7477,
+      "polygon_area": 7665.5
+    }
+  ]
+}

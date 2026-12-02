@@ -1,0 +1,6 @@
+{
+  "dilation_pixels": 5,
+  "minimum_intersection_area": 1.0,
+  "output_folder": null,
+  "debug_mode": false
+}

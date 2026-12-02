@@ -1,0 +1,30 @@
+{
+  "imagen": "IMG_3900",
+  "total_detecciones": 4,
+  "detecciones": [
+    {
+      "class_id": 5,
+      "class_name": "LED",
+      "confidence": 0.7665,
+      "polygon_area": 8032.5
+    },
+    {
+      "class_id": 1,
+      "class_name": "Capacitor",
+      "confidence": 0.7016,
+      "polygon_area": 1144.5
+    },
+    {
+      "class_id": 5,
+      "class_name": "LED",
+      "confidence": 0.6276,
+      "polygon_area": 11304.0
+    },
+    {
+      "class_id": 6,
+      "class_name": "Resistor",
+      "confidence": 0.6172,
+      "polygon_area": 12100.5
+    }
+  ]
+}

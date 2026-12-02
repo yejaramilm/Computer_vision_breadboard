@@ -1,0 +1,30 @@
+{
+  "imagen": "IMG_3888",
+  "total_detecciones": 4,
+  "detecciones": [
+    {
+      "class_id": 5,
+      "class_name": "LED",
+      "confidence": 0.9606,
+      "polygon_area": 12357.5
+    },
+    {
+      "class_id": 5,
+      "class_name": "LED",
+      "confidence": 0.9565,
+      "polygon_area": 8798.5
+    },
+    {
+      "class_id": 6,
+      "class_name": "Resistor",
+      "confidence": 0.9513,
+      "polygon_area": 9177.5
+    },
+    {
+      "class_id": 5,
+      "class_name": "LED",
+      "confidence": 0.8247,
+      "polygon_area": 11143.0
+    }
+  ]
+}

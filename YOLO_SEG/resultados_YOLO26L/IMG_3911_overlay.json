@@ -1,0 +1,48 @@
+{
+  "imagen": "IMG_3911",
+  "total_detecciones": 7,
+  "detecciones": [
+    {
+      "class_id": 6,
+      "class_name": "Resistor",
+      "confidence": 0.9307,
+      "polygon_area": 9136.0
+    },
+    {
+      "class_id": 6,
+      "class_name": "Resistor",
+      "confidence": 0.8606,
+      "polygon_area": 11150.0
+    },
+    {
+      "class_id": 6,
+      "class_name": "Resistor",
+      "confidence": 0.8365,
+      "polygon_area": 8820.0
+    },
+    {
+      "class_id": 6,
+      "class_name": "Resistor",
+      "confidence": 0.8111,
+      "polygon_area": 11386.5
+    },
+    {
+      "class_id": 6,
+      "class_name": "Resistor",
+      "confidence": 0.7227,
+      "polygon_area": 5838.5
+    },
+    {
+      "class_id": 6,
+      "class_name": "Resistor",
+      "confidence": 0.6057,
+      "polygon_area": 9180.0
+    },
+    {
+      "class_id": 6,
+      "class_name": "Resistor",
+      "confidence": 0.5768,
+      "polygon_area": 7318.5
+    }
+  ]
+}

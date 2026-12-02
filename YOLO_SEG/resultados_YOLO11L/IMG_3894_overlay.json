@@ -1,0 +1,12 @@
+{
+  "imagen": "IMG_3894",
+  "total_detecciones": 1,
+  "detecciones": [
+    {
+      "class_id": 6,
+      "class_name": "Resistor",
+      "confidence": 0.5842,
+      "polygon_area": 9149.0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+path: /content/drive/MyDrive/VISION-ARTIFICIAL-EAFIT/merged_dataset_yolo_seg
+train: images/train
+val: images/valid
+test: images/test
+
+names:
+  0: Breadboard
+  1: Capacitor
+  2: Diode
+  3: IC
+  4: Jumper
+  5: LED
+  6: Resistor
