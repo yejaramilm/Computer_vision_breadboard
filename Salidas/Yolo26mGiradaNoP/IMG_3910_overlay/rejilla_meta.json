@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "rotacion_grados": 0.07338278638327687,
+    "pitch_x_px": 37.60334235345638,
+    "pitch_y_px": 37.79836225080586,
+    "filas_centrales": 10,
+    "filas_centrales_ocultas": 0,
+    "columnas_centrales": 30,
+    "filas_de_riel": 4,
+    "tipo": "ESTANDAR / half-size (~400 puntos)",
+    "blobs_crudos": 415,
+    "detectados": 381,
+    "ocluidos": 19,
+    "descartados": 34,
+    "descartados_por_motivo": {
+      "fuera_de_rejilla_x": 2,
+      "sin_fila_valida": 32
+    }
+  },
+  "descartados": [
+    {
+      "x": 456.2377624511719,
+      "y": 788.3943481445312,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 12.425707817077637,
+      "y": 594.135009765625,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 9.198243141174316,
+      "y": 141.5334930419922,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 541.7901000976562,
+      "y": 1510.5726318359375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 810.0433959960938,
+      "y": 1713.1732177734375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 982.0008544921875,
+      "y": 1514.922607421875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 28.2969970703125,
+      "y": 1096.9891357421875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 142.93492126464844,
+      "y": 120.81255340576172,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 313.25762939453125,
+      "y": 1702.168701171875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1585.9991455078125,
+      "y": 1592.7379150390625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 212.3724365234375,
+      "y": 1641.1983642578125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 476.88916015625,
+      "y": 1589.4979248046875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 139.6229248046875,
+      "y": 1562.513427734375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 181.56475830078125,
+      "y": 1538.197509765625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 96.77037048339844,
+      "y": 1445.9263916015625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 554.9931030273438,
+      "y": 1798.630859375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 525.8306884765625,
+      "y": 1796.07568359375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 594.134765625,
+      "y": 1784.830078125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 80.92266845703125,
+      "y": 1783.405517578125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 523.1663818359375,
+      "y": 1695.904296875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 190.8765411376953,
+      "y": 1664.894775390625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 184.7123565673828,
+      "y": 1442.645751953125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 46.8046989440918,
+      "y": 1333.712158203125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 34.12297058105469,
+      "y": 1290.701171875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 260.67816162109375,
+      "y": 1803.265869140625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 225.97109985351562,
+      "y": 1661.8602294921875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 116.19127655029297,
+      "y": 1554.3280029296875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 9.272162437438965,
+      "y": 1338.6881103515625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 37.83699417114258,
+      "y": 1668.869873046875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 803.7540283203125,
+      "y": 668.5562133789062,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 536.3981323242188,
+      "y": 670.4869384765625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 463.3279113769531,
+      "y": 1152.4849853515625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1154.1563720703125,
+      "y": 670.7003173828125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 850.419677734375,
+      "y": 542.1151123046875,
+      "motivo": "sin_fila_valida"
+    }
+  ]
+}

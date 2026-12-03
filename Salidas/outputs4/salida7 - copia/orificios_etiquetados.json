@@ -1,0 +1,162 @@
+[
+  {
+    "label": "a1",
+    "fila": "a",
+    "columna": 1,
+    "x": 184.2002410888672,
+    "y": 146.02716064453125,
+    "estado": "detectado"
+  },
+  {
+    "label": "b1",
+    "fila": "b",
+    "columna": 1,
+    "x": 183.4285576880958,
+    "y": 158.35764007783874,
+    "estado": "ocluido"
+  },
+  {
+    "label": "c1",
+    "fila": "c",
+    "columna": 1,
+    "x": 187.36354064941406,
+    "y": 173.0,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_1",
+    "fila": "PWR1",
+    "columna": 1,
+    "x": 160.4475860595703,
+    "y": 45.73680877685547,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_2",
+    "fila": "PWR1",
+    "columna": 2,
+    "x": 184.54574584960938,
+    "y": 44.268619537353516,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_4",
+    "fila": "PWR1",
+    "columna": 4,
+    "x": 216.80567932128906,
+    "y": 47.36159896850586,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_5",
+    "fila": "PWR1",
+    "columna": 5,
+    "x": 237.8108367919922,
+    "y": 48.58479309082031,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_7",
+    "fila": "PWR1",
+    "columna": 7,
+    "x": 271.193359375,
+    "y": 47.01920700073242,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_8",
+    "fila": "PWR1",
+    "columna": 8,
+    "x": 290.162109375,
+    "y": 43.51823043823242,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_10",
+    "fila": "PWR1",
+    "columna": 10,
+    "x": 331.24627685546875,
+    "y": 47.542869567871094,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_11",
+    "fila": "PWR1",
+    "columna": 11,
+    "x": 344.34991455078125,
+    "y": 47.734893798828125,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_12",
+    "fila": "PWR1",
+    "columna": 12,
+    "x": 363.057373046875,
+    "y": 47.68213653564453,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_13",
+    "fila": "PWR1",
+    "columna": 13,
+    "x": 385.3735046386719,
+    "y": 45.20319747924805,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_15",
+    "fila": "PWR1",
+    "columna": 15,
+    "x": 421.5694885253906,
+    "y": 45.45538330078125,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_16",
+    "fila": "PWR1",
+    "columna": 16,
+    "x": 439.78070068359375,
+    "y": 45.08333969116211,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_17",
+    "fila": "PWR1",
+    "columna": 17,
+    "x": 454.9422912597656,
+    "y": 44.31003189086914,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_18",
+    "fila": "PWR1",
+    "columna": 18,
+    "x": 472.4784240722656,
+    "y": 43.657718658447266,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_19",
+    "fila": "PWR1",
+    "columna": 19,
+    "x": 493.864501953125,
+    "y": 44.01844787597656,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_20",
+    "fila": "PWR1",
+    "columna": 20,
+    "x": 508.65069580078125,
+    "y": 43.43135070800781,
+    "estado": "detectado"
+  },
+  {
+    "label": "PWR1_21",
+    "fila": "PWR1",
+    "columna": 21,
+    "x": 526.8814086914062,
+    "y": 43.58475875854492,
+    "estado": "detectado"
+  }
+]

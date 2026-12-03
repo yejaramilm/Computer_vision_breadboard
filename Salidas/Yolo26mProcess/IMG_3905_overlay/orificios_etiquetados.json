@@ -1,0 +1,74 @@
+[
+  {
+    "label": "a1",
+    "fila": "a",
+    "columna": 1,
+    "x": 271.6597595214844,
+    "y": 266.4602355957031,
+    "estado": "detectado"
+  },
+  {
+    "label": "b1",
+    "fila": "b",
+    "columna": 1,
+    "x": 283.0405967929298,
+    "y": 275.30365858808443,
+    "estado": "ocluido"
+  },
+  {
+    "label": "c1",
+    "fila": "c",
+    "columna": 1,
+    "x": 285.65655517578125,
+    "y": 281.21990966796875,
+    "estado": "detectado"
+  },
+  {
+    "label": "d1",
+    "fila": "d",
+    "columna": 1,
+    "x": 311.7449035644531,
+    "y": 301.4927062988281,
+    "estado": "detectado"
+  },
+  {
+    "label": "e1",
+    "fila": "e",
+    "columna": 1,
+    "x": 318.96573740972883,
+    "y": 312.9613803713551,
+    "estado": "ocluido"
+  },
+  {
+    "label": "f1",
+    "fila": "f",
+    "columna": 1,
+    "x": 326.5777565762103,
+    "y": 320.94050849886594,
+    "estado": "ocluido"
+  },
+  {
+    "label": "g1",
+    "fila": "g",
+    "columna": 1,
+    "x": 334.1897757426917,
+    "y": 328.91963662637676,
+    "estado": "ocluido"
+  },
+  {
+    "label": "h1",
+    "fila": "h",
+    "columna": 1,
+    "x": 341.61528564340904,
+    "y": 336.7032606049946,
+    "estado": "ocluido"
+  },
+  {
+    "label": "i1",
+    "fila": "i",
+    "columna": 1,
+    "x": 352.703369140625,
+    "y": 346.5683288574219,
+    "estado": "detectado"
+  }
+]

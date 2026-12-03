@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "rotacion_grados": -0.16379892748610136,
+    "pitch_x_px": 26.027824041644294,
+    "pitch_y_px": 26.10682910489804,
+    "filas_centrales": 15,
+    "filas_centrales_ocultas": 1,
+    "columnas_centrales": 32,
+    "filas_de_riel": 2,
+    "tipo": "ESTANDAR / half-size (~400 puntos)",
+    "blobs_crudos": 450,
+    "detectados": 382,
+    "ocluidos": 148,
+    "descartados": 68,
+    "descartados_por_motivo": {
+      "fuera_de_rejilla_x": 67,
+      "sin_fila_valida": 1
+    }
+  },
+  "descartados": [
+    {
+      "x": 710.9133911132812,
+      "y": 200.27789306640625,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 554.5119018554688,
+      "y": 204.00498962402344,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 684.8313598632812,
+      "y": 200.5877227783203,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 762.8893432617188,
+      "y": 200.07269287109375,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 658.9027709960938,
+      "y": 203.8310089111328,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 814.3963012695312,
+      "y": 200.4031524658203,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 528.6035766601562,
+      "y": 201.6156005859375,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 788.400146484375,
+      "y": 200.53175354003906,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 840.2578125,
+      "y": 200.9016876220703,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 633.7185668945312,
+      "y": 202.5438232421875,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 581.0081787109375,
+      "y": 200.81826782226562,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 476.6730041503906,
+      "y": 195.36485290527344,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 738.43994140625,
+      "y": 200.75408935546875,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 905.1347045898438,
+      "y": 322.7674865722656,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 902.940185546875,
+      "y": 426.4300537109375,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 905.039306640625,
+      "y": 479.37640380859375,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 476.94195556640625,
+      "y": 531.5440673828125,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 169.12051391601562,
+      "y": 582.8748168945312,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 142.3455352783203,
+      "y": 583.1964111328125,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 302.0585632324219,
+      "y": 582.093994140625,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 248.6295928955078,
+      "y": 582.262451171875,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 222.18386840820312,
+      "y": 582.4335327148438,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 195.81695556640625,
+      "y": 582.6235961914062,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 407.0515441894531,
+      "y": 581.157470703125,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 380.8823547363281,
+      "y": 581.3170166015625,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 354.6056823730469,
+      "y": 581.4457397460938,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 328.4035339355469,
+      "y": 581.7362060546875,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 510.8836975097656,
+      "y": 579.7703857421875,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 484.89605712890625,
+      "y": 580.0518188476562,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 458.9059143066406,
+      "y": 580.4150390625,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 639.6458129882812,
+      "y": 578.8480224609375,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 613.7952880859375,
+      "y": 579.0741577148438,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 562.82568359375,
+      "y": 579.2672119140625,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 536.8286743164062,
+      "y": 579.4415893554688,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 716.8125610351562,
+      "y": 578.116455078125,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 690.9791870117188,
+      "y": 578.3593139648438,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 665.3517456054688,
+      "y": 578.5358276367188,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 869.6572875976562,
+      "y": 576.6223754882812,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 844.1136474609375,
+      "y": 576.6513671875,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 818.7129516601562,
+      "y": 576.8446655273438,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 793.1592407226562,
+      "y": 577.1046752929688,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 767.7930908203125,
+      "y": 577.3938598632812,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 169.211181640625,
+      "y": 609.9866943359375,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 142.4649200439453,
+      "y": 610.3693237304688,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 302.0947265625,
+      "y": 608.996826171875,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 248.69650268554688,
+      "y": 609.27197265625,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 222.34866333007812,
+      "y": 609.2333374023438,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 195.85394287109375,
+      "y": 609.6752319335938,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 406.9770812988281,
+      "y": 607.5431518554688,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 380.87945556640625,
+      "y": 607.8673706054688,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 354.6256103515625,
+      "y": 608.2186279296875,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 328.3233947753906,
+      "y": 608.5690307617188,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 458.8708190917969,
+      "y": 606.8004150390625,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 613.583251953125,
+      "y": 605.6732788085938,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 562.7859497070312,
+      "y": 605.738037109375,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 536.92822265625,
+      "y": 606.0452270507812,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 511.0263977050781,
+      "y": 606.233154296875,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 484.9994201660156,
+      "y": 606.4994506835938,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 690.91455078125,
+      "y": 604.7237548828125,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 665.2259521484375,
+      "y": 605.0999145507812,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 639.6067504882812,
+      "y": 605.3135375976562,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 716.7120971679688,
+      "y": 604.5487060546875,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 869.3975219726562,
+      "y": 602.7677612304688,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 843.9097900390625,
+      "y": 602.7838745117188,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 818.5204467773438,
+      "y": 602.9710083007812,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 793.0839233398438,
+      "y": 603.0568237304688,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 767.5350341796875,
+      "y": 603.433837890625,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 909.5,
+      "y": 567.5,
+      "motivo": "sin_fila_valida"
+    }
+  ]
+}

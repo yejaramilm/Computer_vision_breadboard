@@ -1,0 +1,1503 @@
+{
+  "meta": {
+    "rotacion_grados": 0.3319314208433144,
+    "pitch_x_px": 37.49129162304352,
+    "pitch_y_px": 37.504785791059895,
+    "filas_centrales": 33,
+    "filas_centrales_ocultas": 0,
+    "columnas_centrales": 5,
+    "filas_de_riel": 0,
+    "tipo": "MINI (~170 puntos)",
+    "blobs_crudos": 446,
+    "detectados": 150,
+    "ocluidos": 15,
+    "descartados": 296,
+    "descartados_por_motivo": {
+      "fuera_del_bloque_central": 150,
+      "fuera_de_rejilla_x": 6,
+      "sin_fila_valida": 140
+    }
+  },
+  "descartados": [
+    {
+      "x": 236.30096435546875,
+      "y": 566.8956909179688,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 1913.448974609375,
+      "y": 645.6698608398438,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 747.5609130859375,
+      "y": 1131.79443359375,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 1838.686279296875,
+      "y": 1553.9285888671875,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 1733.4832763671875,
+      "y": 1575.032470703125,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 1654.087158203125,
+      "y": 1589.439453125,
+      "motivo": "fuera_de_rejilla_x"
+    },
+    {
+      "x": 927.70751953125,
+      "y": 487.10711669921875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 777.16845703125,
+      "y": 485.5541687011719,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 814.7907104492188,
+      "y": 485.9510803222656,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 889.8858032226562,
+      "y": 486.11773681640625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 852.4686279296875,
+      "y": 486.29681396484375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 1337.5211181640625,
+      "y": 507.6514587402344,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 1299.9058837890625,
+      "y": 507.36065673828125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 669.162841796875,
+      "y": 504.5503234863281,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 631.8358154296875,
+      "y": 504.1264953613281,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 927.6082153320312,
+      "y": 525.3357543945312,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 889.6324462890625,
+      "y": 525.0479736328125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 851.9976806640625,
+      "y": 524.4257202148438,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 814.171630859375,
+      "y": 523.9328002929688,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 776.3339233398438,
+      "y": 523.3413696289062,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 889.21435546875,
+      "y": 562.5940551757812,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 851.8165283203125,
+      "y": 561.661376953125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 927.078857421875,
+      "y": 562.8773193359375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 813.95166015625,
+      "y": 560.9288940429688,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 775.7387084960938,
+      "y": 560.9225463867188,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 2019.016357421875,
+      "y": 573.31884765625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 926.9063110351562,
+      "y": 600.8335571289062,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 888.9972534179688,
+      "y": 599.8662719726562,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 851.458251953125,
+      "y": 599.5285034179688,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 775.733642578125,
+      "y": 599.1041259765625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 813.36474609375,
+      "y": 598.6659545898438,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 1230.49853515625,
+      "y": 599.0454711914062,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 926.5786743164062,
+      "y": 637.659423828125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 888.6607055664062,
+      "y": 637.7740478515625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 850.908447265625,
+      "y": 637.51171875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 775.4232788085938,
+      "y": 636.3193969726562,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 813.3827514648438,
+      "y": 636.7305908203125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 926.489990234375,
+      "y": 675.02783203125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 775.1036376953125,
+      "y": 674.1002197265625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 888.4987182617188,
+      "y": 675.2184448242188,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 813.0778198242188,
+      "y": 673.7296142578125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 926.4086303710938,
+      "y": 712.9292602539062,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 888.2213134765625,
+      "y": 712.9032592773438,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 774.6582641601562,
+      "y": 711.4535522460938,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 850.8475341796875,
+      "y": 712.291748046875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 813.1507568359375,
+      "y": 712.0880737304688,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 888.150390625,
+      "y": 750.4467163085938,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 926.0562744140625,
+      "y": 750.9574584960938,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 774.6409301757812,
+      "y": 749.6009521484375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 850.71142578125,
+      "y": 749.8472290039062,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 925.5554809570312,
+      "y": 788.9628295898438,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 887.8182983398438,
+      "y": 788.1527099609375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 850.1596069335938,
+      "y": 787.9388427734375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 812.8043212890625,
+      "y": 787.5111694335938,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 774.934814453125,
+      "y": 787.003173828125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 1231.9898681640625,
+      "y": 786.7144165039062,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 925.2901000976562,
+      "y": 826.2442626953125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 887.8328857421875,
+      "y": 825.824951171875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 774.3792724609375,
+      "y": 824.8735961914062,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 850.2417602539062,
+      "y": 826.142578125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 774.2140502929688,
+      "y": 862.731201171875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 887.1979370117188,
+      "y": 901.3248291015625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 924.9840087890625,
+      "y": 901.3616943359375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 773.7552490234375,
+      "y": 899.7916870117188,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 849.575927734375,
+      "y": 901.01171875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 886.9649047851562,
+      "y": 938.9375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 924.6021118164062,
+      "y": 938.8804931640625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 773.981689453125,
+      "y": 937.7974243164062,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 924.1102905273438,
+      "y": 976.4718627929688,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 886.4722290039062,
+      "y": 976.3786010742188,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 774.0466918945312,
+      "y": 974.9803466796875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 811.6043090820312,
+      "y": 975.9578857421875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 849.2535400390625,
+      "y": 976.7723999023438,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 924.0432739257812,
+      "y": 1013.9666137695312,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 848.6712646484375,
+      "y": 1013.8839111328125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 773.383056640625,
+      "y": 1013.1087036132812,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 886.1842651367188,
+      "y": 1013.9832153320312,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 811.1630859375,
+      "y": 1013.5734252929688,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 923.7798461914062,
+      "y": 1051.9989013671875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 810.7220458984375,
+      "y": 1051.1990966796875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 885.857177734375,
+      "y": 1051.5833740234375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 848.496337890625,
+      "y": 1051.2198486328125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 773.1200561523438,
+      "y": 1050.456787109375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 1332.4388427734375,
+      "y": 1072.265625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 1294.37548828125,
+      "y": 1071.607666015625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 628.1181640625,
+      "y": 1068.526123046875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 665.4299926757812,
+      "y": 1068.8973388671875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 922.3804931640625,
+      "y": 1090.139404296875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 885.4470825195312,
+      "y": 1088.9842529296875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 847.7512817382812,
+      "y": 1088.3729248046875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 810.6348266601562,
+      "y": 1088.4295654296875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 772.254638671875,
+      "y": 1087.2374267578125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 1219.8021240234375,
+      "y": 1088.57177734375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 922.8726806640625,
+      "y": 1126.97607421875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 885.320556640625,
+      "y": 1126.702392578125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 772.4951782226562,
+      "y": 1125.7125244140625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 847.4718627929688,
+      "y": 1126.406005859375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 810.2345581054688,
+      "y": 1125.9637451171875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 922.55322265625,
+      "y": 1164.289306640625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 885.3724365234375,
+      "y": 1163.814697265625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 809.9636840820312,
+      "y": 1163.523193359375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 775.7830200195312,
+      "y": 1160.811279296875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 1331.0582275390625,
+      "y": 1185.2125244140625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 1293.5765380859375,
+      "y": 1185.1593017578125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 665.4484252929688,
+      "y": 1181.5267333984375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 627.50341796875,
+      "y": 1181.43310546875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 922.3357543945312,
+      "y": 1201.65869140625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 809.9056396484375,
+      "y": 1200.7926025390625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 885.2943115234375,
+      "y": 1239.2403564453125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 809.3958129882812,
+      "y": 1238.254638671875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 1814.84814453125,
+      "y": 1254.091796875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 808.7431640625,
+      "y": 1275.977783203125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 771.4569091796875,
+      "y": 1275.5147705078125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 920.671875,
+      "y": 1313.718994140625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 884.0774536132812,
+      "y": 1313.8778076171875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 808.6809692382812,
+      "y": 1313.41455078125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 921.3032836914062,
+      "y": 1351.5404052734375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 883.4430541992188,
+      "y": 1351.0103759765625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 845.8143310546875,
+      "y": 1350.83935546875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 808.3209838867188,
+      "y": 1350.626953125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 770.7628784179688,
+      "y": 1350.428466796875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 920.9275512695312,
+      "y": 1388.855224609375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 883.2442016601562,
+      "y": 1388.349365234375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 845.6140747070312,
+      "y": 1388.4111328125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 808.2208862304688,
+      "y": 1388.0068359375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 770.3969116210938,
+      "y": 1387.783935546875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 920.7667846679688,
+      "y": 1426.0260009765625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 883.0784912109375,
+      "y": 1425.9207763671875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 845.4948120117188,
+      "y": 1425.6771240234375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 808.01953125,
+      "y": 1425.28271484375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 770.3350830078125,
+      "y": 1424.85986328125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 738.2153930664062,
+      "y": 1433.8199462890625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 920.66064453125,
+      "y": 1463.4775390625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 845.2814331054688,
+      "y": 1463.2501220703125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 770.285888671875,
+      "y": 1462.8370361328125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 882.91015625,
+      "y": 1463.0333251953125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 807.68896484375,
+      "y": 1462.580078125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 1706.4373779296875,
+      "y": 1456.80810546875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 920.5437622070312,
+      "y": 1500.4776611328125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 882.6809692382812,
+      "y": 1500.2301025390625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 844.9885864257812,
+      "y": 1500.518798828125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 807.625244140625,
+      "y": 1500.012451171875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 770.2535400390625,
+      "y": 1499.6766357421875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 462.2355041503906,
+      "y": 1505.42529296875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 920.2066650390625,
+      "y": 1537.6475830078125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 882.5322875976562,
+      "y": 1537.6624755859375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 845.1180419921875,
+      "y": 1537.538818359375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 807.5654907226562,
+      "y": 1537.3848876953125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 770.0477905273438,
+      "y": 1536.8790283203125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 920.0962524414062,
+      "y": 1575.185791015625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 882.5604858398438,
+      "y": 1575.5701904296875,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 844.919921875,
+      "y": 1575.3070068359375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 807.65234375,
+      "y": 1575.1783447265625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 769.94580078125,
+      "y": 1574.155517578125,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 1637.4442138671875,
+      "y": 1570.761962890625,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 1774.7940673828125,
+      "y": 1584.382568359375,
+      "motivo": "fuera_del_bloque_central"
+    },
+    {
+      "x": 1329.2952880859375,
+      "y": 1410.240966796875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1291.638427734375,
+      "y": 1334.62939453125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1332.56005859375,
+      "y": 1034.838623046875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1333.3272705078125,
+      "y": 959.8677368164062,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1295.7392578125,
+      "y": 846.4063720703125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1296.71875,
+      "y": 771.6221923828125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1334.855224609375,
+      "y": 771.3051147460938,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1329.3536376953125,
+      "y": 1485.170654296875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1290.884521484375,
+      "y": 1484.722900390625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1329.2940673828125,
+      "y": 1448.0093994140625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1291.3193359375,
+      "y": 1447.428955078125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1329.8165283203125,
+      "y": 1334.837890625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1292.0712890625,
+      "y": 1297.7908935546875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1331.0703125,
+      "y": 1222.841796875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1331.8580322265625,
+      "y": 1109.5950927734375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1294.826171875,
+      "y": 996.5369262695312,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1295.2022705078125,
+      "y": 959.1832275390625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1333.4815673828125,
+      "y": 884.0803833007812,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1295.5667724609375,
+      "y": 883.7101440429688,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1334.6287841796875,
+      "y": 808.9121704101562,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1296.0760498046875,
+      "y": 808.6766357421875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1296.975830078125,
+      "y": 733.6595458984375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1297.7718505859375,
+      "y": 658.3030395507812,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1336.33251953125,
+      "y": 621.1033935546875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 183.0338897705078,
+      "y": 1814.9638671875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1329.177001953125,
+      "y": 1522.548583984375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1290.5152587890625,
+      "y": 1521.8916015625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1291.6343994140625,
+      "y": 1409.749755859375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1330.433349609375,
+      "y": 1297.5133056640625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1292.5653076171875,
+      "y": 1260.0966796875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1331.0384521484375,
+      "y": 1259.9417724609375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1294.4810791015625,
+      "y": 1034.385498046875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1333.050537109375,
+      "y": 997.3938598632812,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1334.2769775390625,
+      "y": 846.5247802734375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1334.8177490234375,
+      "y": 734.1303100585938,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1298.0126953125,
+      "y": 620.9605712890625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 167.22402954101562,
+      "y": 1829.9122314453125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 38.814483642578125,
+      "y": 1825.521484375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1496.73876953125,
+      "y": 1797.6881103515625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1112.0023193359375,
+      "y": 1776.1751708984375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 246.06240844726562,
+      "y": 1637.056640625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 626.2969360351562,
+      "y": 1481.3304443359375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 626.3795776367188,
+      "y": 1443.833984375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1293.0218505859375,
+      "y": 1222.515869140625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 628.0735473632812,
+      "y": 1030.748779296875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 628.9063110351562,
+      "y": 956.2780151367188,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1335.275146484375,
+      "y": 658.4801635742188,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1336.7069091796875,
+      "y": 583.3488159179688,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1337.521728515625,
+      "y": 545.933837890625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 761.2408447265625,
+      "y": 190.74940490722656,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1023.7479248046875,
+      "y": 1762.2706298828125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1328.4732666015625,
+      "y": 1560.2183837890625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 626.8399047851562,
+      "y": 1330.837890625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 664.7870483398438,
+      "y": 1293.65869140625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 626.9136352539062,
+      "y": 1293.6954345703125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 665.1146850585938,
+      "y": 1256.4591064453125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 627.388916015625,
+      "y": 1218.8695068359375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1875.7515869140625,
+      "y": 1116.45849609375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 627.8906860351562,
+      "y": 1105.5965576171875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1943.361328125,
+      "y": 1002.236083984375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 628.6810913085938,
+      "y": 993.1793823242188,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 667.4172973632812,
+      "y": 880.2415771484375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 629.808837890625,
+      "y": 842.7042236328125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 629.893798828125,
+      "y": 730.0595092773438,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1298.8326416015625,
+      "y": 583.391357421875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 631.0892333984375,
+      "y": 579.4988403320312,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1825.0147705078125,
+      "y": 551.7910766601562,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 292.7121887207031,
+      "y": 375.7094421386719,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 390.2842102050781,
+      "y": 256.66607666015625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1140.41552734375,
+      "y": 183.54212951660156,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1691.79833984375,
+      "y": 153.60504150390625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1521.6602783203125,
+      "y": 148.88116455078125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1132.99560546875,
+      "y": 85.68187713623047,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1650.7965087890625,
+      "y": 1859.486083984375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1571.289794921875,
+      "y": 1851.66015625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 436.81793212890625,
+      "y": 1819.809814453125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 662.8355712890625,
+      "y": 1556.0277099609375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1713.48193359375,
+      "y": 1408.3604736328125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 664.2929077148438,
+      "y": 1331.32763671875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 627.2373046875,
+      "y": 1256.19189453125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1850.510009765625,
+      "y": 1114.3743896484375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1294.364013671875,
+      "y": 1109.523681640625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 665.599609375,
+      "y": 1106.111328125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 665.9819946289062,
+      "y": 1031.2684326171875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 667.5374145507812,
+      "y": 842.7245483398438,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 668.2129516601562,
+      "y": 805.754150390625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 629.8880615234375,
+      "y": 805.2215576171875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 630.0264282226562,
+      "y": 767.96728515625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 669.3294677734375,
+      "y": 579.986328125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1299.5577392578125,
+      "y": 545.438232421875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 669.2069702148438,
+      "y": 542.1334838867188,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1956.865234375,
+      "y": 474.2677307128906,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 234.41329956054688,
+      "y": 403.82427978515625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 535.089111328125,
+      "y": 71.73043823242188,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1839.8076171875,
+      "y": 10.31167221069336,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1486.5872802734375,
+      "y": 1917.9364013671875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1388.7589111328125,
+      "y": 1889.8189697265625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1893.4263916015625,
+      "y": 1854.0584716796875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1831.4261474609375,
+      "y": 1817.766357421875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1548.450439453125,
+      "y": 1786.8641357421875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1822.7760009765625,
+      "y": 1732.673583984375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1484.184326171875,
+      "y": 1719.053955078125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1814.6947021484375,
+      "y": 1703.0802001953125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1860.587158203125,
+      "y": 1601.251953125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1290.0870361328125,
+      "y": 1560.2672119140625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 625.8927001953125,
+      "y": 1556.063720703125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 662.5447998046875,
+      "y": 1518.3406982421875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 626.1864624023438,
+      "y": 1518.3984375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 664.193603515625,
+      "y": 1443.7906494140625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1853.652587890625,
+      "y": 1377.189453125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1741.4898681640625,
+      "y": 1220.015869140625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1829.8839111328125,
+      "y": 1155.3272705078125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 666.4945068359375,
+      "y": 993.90087890625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 629.7389526367188,
+      "y": 880.406982421875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 667.9547119140625,
+      "y": 768.2996215820312,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 668.1802368164062,
+      "y": 730.9413452148438,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 631.3497314453125,
+      "y": 617.0708618164062,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 631.9303588867188,
+      "y": 541.529052734375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 468.0738830566406,
+      "y": 85.41476440429688,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1803.035888671875,
+      "y": 15.156981468200684,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1522.66162109375,
+      "y": 1944.8829345703125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 957.5226440429688,
+      "y": 1890.4566650390625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1614.0936279296875,
+      "y": 1880.50927734375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1557.1680908203125,
+      "y": 1860.0113525390625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1832.5145263671875,
+      "y": 1771.3038330078125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1815.388671875,
+      "y": 1747.130126953125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1642.197998046875,
+      "y": 1704.589111328125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 663.6753540039062,
+      "y": 1406.4940185546875,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 626.2992553710938,
+      "y": 1406.77880859375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 661.813232421875,
+      "y": 1218.9547119140625,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 666.6907958984375,
+      "y": 956.5106811523438,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 630.8735961914062,
+      "y": 654.6882934570312,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 668.4327392578125,
+      "y": 654.8438110351562,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 968.5440673828125,
+      "y": 1915.0684814453125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1804.16357421875,
+      "y": 1823.7454833984375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 663.4826049804688,
+      "y": 1480.7843017578125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1718.7357177734375,
+      "y": 1919.8936767578125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1235.56884765625,
+      "y": 1873.6505126953125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 1680.9390869140625,
+      "y": 1873.091552734375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 668.2999267578125,
+      "y": 617.7356567382812,
+      "motivo": "sin_fila_valida"
+    }
+  ]
+}

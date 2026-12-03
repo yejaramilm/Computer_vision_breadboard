@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "rotacion_grados": -0.0396843962801244,
+    "pitch_x_px": 31.246891072154213,
+    "pitch_y_px": 31.280369606380845,
+    "filas_centrales": 10,
+    "filas_centrales_ocultas": 0,
+    "columnas_centrales": 23,
+    "filas_de_riel": 2,
+    "tipo": "ESTANDAR / half-size (~400 puntos)",
+    "blobs_crudos": 270,
+    "detectados": 270,
+    "ocluidos": 0,
+    "descartados": 0,
+    "descartados_por_motivo": {}
+  },
+  "descartados": []
+}

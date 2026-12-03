@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "rotacion_grados": -0.014851784554987738,
+    "pitch_x_px": 18.685599248266396,
+    "pitch_y_px": 18.59886856466928,
+    "filas_centrales": 5,
+    "filas_centrales_ocultas": 0,
+    "columnas_centrales": 31,
+    "filas_de_riel": 0,
+    "tipo": "ESTANDAR / half-size (~400 puntos)",
+    "blobs_crudos": 138,
+    "detectados": 131,
+    "ocluidos": 24,
+    "descartados": 7,
+    "descartados_por_motivo": {
+      "sin_fila_valida": 7
+    }
+  },
+  "descartados": [
+    {
+      "x": 325.5117492675781,
+      "y": 263.9334411621094,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 305.5769958496094,
+      "y": 264.03753662109375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 135.89688110351562,
+      "y": 264.6361999511719,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 117.99221801757812,
+      "y": 264.5841369628906,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 100.02452087402344,
+      "y": 265.03070068359375,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 80.72012329101562,
+      "y": 263.634033203125,
+      "motivo": "sin_fila_valida"
+    },
+    {
+      "x": 61.88277816772461,
+      "y": 264.91461181640625,
+      "motivo": "sin_fila_valida"
+    }
+  ]
+}
